@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://k7xc55wp61sj"]
+
+[ext_resource type="PackedScene" uid="uid://bbggmplvupvuq" path="res://player.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://hyr13mbsrsmn" path="res://ground.tscn" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1100686301]
+
+[node name="Player" parent="." unique_id=1480397398 instance=ExtResource("1_0xm2m")]
+position = Vector2(0, -12)
+
+[node name="Ground" parent="." unique_id=453990765 instance=ExtResource("2_h2yge")]
+position = Vector2(0, 22)
+
+[node name="Ground2" parent="." unique_id=537971481 instance=ExtResource("2_h2yge")]
+position = Vector2(170, -124)
+scale = Vector2(0.20981824, -15.682276)
+
+[node name="Ground2" parent="Ground2" unique_id=1833344591 instance=ExtResource("2_h2yge")]
+position = Vector2(-1291.5941, 5.802729)
+scale = Vector2(-0.9172001, -0.88610566)

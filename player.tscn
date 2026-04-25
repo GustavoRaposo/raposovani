@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bbggmplvupvuq"]
+
+[ext_resource type="Script" uid="uid://d3tksn1o5m2lf" path="res://movimentation.gd" id="1_4flbx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1480397398]
+script = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1216903765]
+shape = SubResource("RectangleShape2D_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=457519575]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=75623530]
+zoom = Vector2(3, 3)
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_left_margin = 0.3
+drag_top_margin = 0.5
+drag_right_margin = 0.3
+drag_bottom_margin = 0.1
